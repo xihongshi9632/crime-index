@@ -2,6 +2,4 @@ streamlit
 streamlit-folium
 folium
 pandas
-sqlite3
 plotly
-numpy
